@@ -1,24 +1,31 @@
-# 💫 About Me:
-I am an aspiring frontend developer with a keen sense of style <br>
+# Hi, I'm Harmanjeet 👋
 
+Product Designer with a Computer Science background, focused on research-driven, human-centered experiences. I take products from first sketch to shipped front-end code.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/theharmonicone) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/harman150304) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:harman150304@gmail.com) 
+📍 Gurdaspur, Punjab, India · Open to remote work
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=HarmanjeetS1ngh&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=HarmanjeetS1ngh&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=HarmanjeetS1ngh&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## What I'm working on
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=HarmanjeetS1ngh&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+- Freelance UX/UI design and front-end development
+- Case studies on UX research, interaction design and design systems
+- Preparing for a master's in UX / HCI
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## Selected work
 
----
-[![](https://visitcount.itsvg.in/api?id=HarmanjeetS1ngh&icon=0&color=0)](https://visitcount.itsvg.in)
+- **TheSecureLancer Website Redesign:** UX/UI case study. Restructured 26 services into one guided journey and added an AI helper limited to the site's own content.
+- **Crunchyroll App Redesign:** UX case study built on 496 user reviews. Task success for removing a show went from 20% to 100% in testing.
+- **Epic Gains:** gamified fitness app UX, 2nd place at Protothon 2026.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Skills
+
+**Design:** Wireframing, Prototyping, Design Systems, Information Architecture
+**Research:** User Interviews, Usability Testing, Heuristic Evaluation, Journey Mapping
+**Tools:** Figma, FigJam, Notion, HTML, CSS, JavaScript, Adobe Lightroom, Claude
+
+## Education
+
+B.Tech in Computer Science & Engineering, Guru Nanak Dev University (2022 – 2026), CGPA 8.94
+
+## Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/harmanjeet-singh-52892824a) · [Medium](https://medium.com/@theharmonicone) · [Email](mailto:harmanjeet.singh.ux@proton.me)
